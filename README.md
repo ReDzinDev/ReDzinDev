@@ -39,7 +39,9 @@ I design and deliver classes on **operational blockchain security** and **social
 ### `#` track-record
 
 <div align="center">
-<img src="assets/stats.svg" width="840" alt="Largest community grown from 50,000 to 120,000+ members. 50+ volunteer moderators led. 9+ brands across Web3, gaming and fintech. 5+ languages localized.">
+<img src="assets/stats.svg" width="840" alt="522 pull requests merged since May 2026. 31 repositories across 4 organizations. 3,300+ contributions on GitHub in 2026. Largest community grown from 50,000 to 120,000+ members.">
+<br>
+<sub>Also: 50+ volunteer moderators led · 9+ brands across Web3, gaming and fintech · communities localized into 5+ languages</sub>
 </div>
 
 <br>

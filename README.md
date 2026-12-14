@@ -12,7 +12,7 @@
 
 | Project | What it is | Stack |
 |:--|:--|:--|
-| [**redline**](https://github.com/ReDzinDev/redline) | Windows writing assistant. Select text in any app, press a hotkey, and get offline grammar fixes or an AI rewrite with a word-level diff. [Latest release: v0.2.1](https://github.com/ReDzinDev/redline/releases/latest). | Rust, Tauri, TypeScript |
+| [**redline**](https://github.com/ReDzinDev/redline) | Windows writing assistant. Select text in any app, press a hotkey, and get offline grammar fixes or an AI rewrite with a word-level diff. [Latest release: v0.2.2](https://github.com/ReDzinDev/redline/releases/latest). | Rust, Tauri, TypeScript |
 | [**community-watcher**](https://github.com/ReDzinDev/community-watcher) | Self-hosted Discord security watcher. Runs with minimum permissions, watches the audit log for bots being added or removed, and alerts by Discord DM, Slack or Telegram. | Python |
 
 <div align="center">

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 104" width="840" height="104" role="img" aria-labelledby="t d">
   <title id="t">Track record</title>
-  <desc id="d">Largest community grown from 50,000 to more than 120,000 members. More than 50 volunteer moderators led. More than 9 brands across Web3, gaming and fintech. More than 5 languages localized.</desc>
+  <desc id="d">522 pull requests merged since May 2026. 31 repositories across 4 organizations. More than 3,300 contributions on GitHub in 2026. Largest community grown from 50,000 to more than 120,000 members.</desc>
   <style>
     text { font-family: "gg sans", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
     .num { font-size: 28px; font-weight: 700; fill: #F2F3F5; }
@@ -9,25 +9,25 @@
 
   <rect x="0" y="0" width="198" height="104" rx="12" fill="#232428"/>
   <rect x="0" y="22" width="4" height="60" rx="2" fill="#5865F2"/>
-  <text class="num" x="22" y="44">120K+</text>
-  <text class="lab" x="22" y="68">members in the largest</text>
-  <text class="lab" x="22" y="85">community, up from 50K</text>
+  <text class="num" x="22" y="44">522</text>
+  <text class="lab" x="22" y="68">pull requests merged</text>
+  <text class="lab" x="22" y="85">since May 2026</text>
 
   <rect x="214" y="0" width="198" height="104" rx="12" fill="#232428"/>
   <rect x="214" y="22" width="4" height="60" rx="2" fill="#23A55A"/>
-  <text class="num" x="236" y="44">50+</text>
-  <text class="lab" x="236" y="68">volunteer moderators</text>
-  <text class="lab" x="236" y="85">led</text>
+  <text class="num" x="236" y="44">31</text>
+  <text class="lab" x="236" y="68">repositories across</text>
+  <text class="lab" x="236" y="85">4 organizations</text>
 
   <rect x="428" y="0" width="198" height="104" rx="12" fill="#232428"/>
-  <rect x="428" y="22" width="4" height="60" rx="2" fill="#EB459E"/>
-  <text class="num" x="450" y="44">9+</text>
-  <text class="lab" x="450" y="68">brands across Web3,</text>
-  <text class="lab" x="450" y="85">gaming and fintech</text>
+  <rect x="428" y="22" width="4" height="60" rx="2" fill="#F0B232"/>
+  <text class="num" x="450" y="44">3,300+</text>
+  <text class="lab" x="450" y="68">contributions on GitHub</text>
+  <text class="lab" x="450" y="85">in 2026</text>
 
   <rect x="642" y="0" width="198" height="104" rx="12" fill="#232428"/>
-  <rect x="642" y="22" width="4" height="60" rx="2" fill="#F0B232"/>
-  <text class="num" x="664" y="44">5+</text>
-  <text class="lab" x="664" y="68">languages</text>
-  <text class="lab" x="664" y="85">localized</text>
+  <rect x="642" y="22" width="4" height="60" rx="2" fill="#EB459E"/>
+  <text class="num" x="664" y="44">120K+</text>
+  <text class="lab" x="664" y="68">members in the largest</text>
+  <text class="lab" x="664" y="85">community, up from 50K</text>
 </svg>

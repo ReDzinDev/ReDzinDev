@@ -1,10 +1,6 @@
 <div align="center">
 
-# Renan D'Avila
-
-**I run online communities and build the tooling that keeps them running.**
-
-`Community Manager` · `Discord & Telegram infrastructure` · `Security education`
+<img src="assets/header.svg" width="840" alt="Renan D'Avila (ReDzinDev). I build the tooling that keeps communities running. Community Manager, Discord and Telegram Infrastructure, Security Education.">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-redzin.dev-5865F2?style=for-the-badge&logoColor=white)](https://redzin.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-redzin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/redzin/)
@@ -28,6 +24,12 @@ Right now that's **Discord & Telegram Infrastructure Lead at Co/Unity**, buildin
 |:--|:--|:--|
 | [**community-watcher**](https://github.com/ReDzinDev/community-watcher) | Self-hosted Discord security watcher. Runs with minimum permissions, watches the audit log for bots being added or removed, and alerts by Discord DM, Slack or Telegram. | Python |
 | [**redline**](https://github.com/ReDzinDev/redline) | Windows writing assistant. Select text in any app, press a hotkey, and get offline grammar fixes or an AI rewrite with a word-level diff. [Latest release: v0.2.1](https://github.com/ReDzinDev/redline/releases/latest). | Rust, Tauri, TypeScript |
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/ReDzinDev/redline/main/docs/demo.gif" width="720" alt="Redline inline grammar check and AI rewrite demo">
+<br>
+<sub>redline: an inline grammar check and AI rewrite, in any Windows app</sub>
+</div>
 
 ---
 

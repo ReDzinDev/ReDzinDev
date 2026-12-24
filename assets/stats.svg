@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 104" width="840" height="104" role="img" aria-labelledby="t d">
   <title id="t">Track record</title>
-  <desc id="d">522 pull requests merged since May 2026. 31 repositories across 4 organizations. More than 3,300 contributions on GitHub in 2026. Largest community grown from 50,000 to more than 120,000 members.</desc>
+  <desc id="d">522 pull requests merged since May 2026. 31 repositories across 4 organizations. More than 3,300 contributions on GitHub in 2026. Largest community supported: more than 120,000 members.</desc>
   <style>
     text { font-family: "gg sans", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
     .num { font-size: 28px; font-weight: 700; fill: #F2F3F5; }
@@ -29,5 +29,5 @@
   <rect x="642" y="22" width="4" height="60" rx="2" fill="#EB459E"/>
   <text class="num" x="664" y="44">120K+</text>
   <text class="lab" x="664" y="68">members in the largest</text>
-  <text class="lab" x="664" y="85">community, up from 50K</text>
+  <text class="lab" x="664" y="85">community supported</text>
 </svg>

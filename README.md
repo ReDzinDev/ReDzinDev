@@ -12,7 +12,7 @@
 
 | Project | What it is | Stack |
 |:--|:--|:--|
-| [**redline**](https://github.com/ReDzinDev/redline) | Windows writing assistant. Select text in any app, press a hotkey, and get offline grammar fixes or an AI rewrite with a word-level diff. [Latest release: v0.2.2](https://github.com/ReDzinDev/redline/releases/latest). | Rust, Tauri, TypeScript |
+| [**redline**](https://github.com/ReDzinDev/redline) | Windows writing assistant. Select text in any app, press a hotkey, and get offline grammar fixes or an AI rewrite with a word-level diff. [Latest release](https://github.com/ReDzinDev/redline/releases/latest). | Rust, Tauri, TypeScript |
 | [**community-watcher**](https://github.com/ReDzinDev/community-watcher) | Self-hosted Discord security watcher. Runs with minimum permissions, watches the audit log for bots being added or removed, and alerts by Discord DM, Slack or Telegram. | Python |
 
 <div align="center">
@@ -25,12 +25,12 @@
 
 I design the systems underneath a community, then run them: channel architecture, permission models, onboarding and verification flows, moderation stacks, and the analytics that show whether any of it is working.
 
-Right now that's **Discord & Telegram Infrastructure Lead at Co/Unity**, building the deployment templates and security layers that client communities launch from. The bots and automation I've shipped for that work:
+Right now that's **Discord & Telegram Infrastructure Lead at Co/Unity**, building the deployment templates and security layers that client communities launch from. Bots and automation I've worked on, built with AI assistance:
 
-- **Onboarding and verification pipelines** with GitHub activity checks, on-chain verification and Airtable reporting
-- **Quiz and attendance bots** that replaced manual class tracking for a security education program
-- **Role assignment and reward distribution** that cut manual moderation workload by about 80%
-- **Audit, report and application forms** for contributor workflows
+- **Onboarding and verification pipelines** at Co/Unity, with GitHub activity checks, on-chain verification and Airtable reporting
+- **Quiz and attendance bots** at Boring Security, built with developers to reduce manual class tracking
+- **Role automation** at Trass Games: 600+ monthly assignments, from more than 4 hours to under 20 minutes
+- **Audit, report and application forms** for contributor workflows at Boring Security
 
 ### `#` security-education
 
@@ -39,15 +39,13 @@ I design and deliver classes on **operational blockchain security** and **social
 ### `#` track-record
 
 <div align="center">
-<img src="assets/stats.svg" width="840" alt="522 pull requests merged since May 2026. 31 repositories across 4 organizations. 3,300+ contributions on GitHub in 2026. Largest community grown from 50,000 to 120,000+ members.">
+<img src="assets/stats.svg" width="840" alt="522 pull requests merged since May 2026. 31 repositories across 4 organizations. 3,300+ contributions on GitHub in 2026. Largest community supported: 120,000+ members.">
 <br>
-<sub>Also: 50+ volunteer moderators led · 9+ brands across Web3, gaming and fintech · communities localized into 5+ languages</sub>
+<sub>Also: 50+ volunteer moderators led · 9+ brands across Web3, gaming and fintech · course content partly localized into 11 languages</sub>
 </div>
 
 <br>
 
 <div align="center">
-<sub>Based in Brazil · Portuguese (native) · English (C2) · Spanish (B1)</sub>
-<br>
-<sub>Open to community operations, trust & safety, and developer community roles.</sub>
+<sub>Based in Brazil · Portuguese (native) · English (C2) · Spanish (A2 to B1)</sub>
 </div>

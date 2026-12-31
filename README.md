@@ -21,11 +21,18 @@
 <sub>redline: an inline grammar check and AI rewrite, in any Windows app</sub>
 </div>
 
+### `#` in-your-browser
+
+| Project | What it is |
+|:--|:--|
+| [**The First 15 Minutes**](https://redzin.dev/first-15-minutes) | A drill for people who run Discord servers. Your server is being taken over, the clock moves, you decide, and afterwards you see what a calm expert would have done. About 7 minutes. |
+| [**Before you sign**](https://beforeyousign.redzin.dev) | A guide for people with a Ledger. See what a request to spend your tokens looks like on the device, or paste one and read in plain words what it does. Unofficial, and nothing you paste leaves the page. |
+
 ### `#` community-infrastructure
 
 I design the systems underneath a community, then run them: channel architecture, permission models, onboarding and verification flows, moderation stacks, and the analytics that show whether any of it is working.
 
-Right now that's **Discord & Telegram Infrastructure Lead at Co/Unity**, building the deployment templates and security layers that client communities launch from. Bots and automation I've worked on, built with AI assistance:
+Right now that's **Discord & Telegram Infrastructure Lead at Co/Unity**, building the deployment templates and security layers that client communities launch from. Bots and automation I've worked on:
 
 - **Onboarding and verification pipelines** at Co/Unity, with GitHub activity checks, on-chain verification and Airtable reporting
 - **Quiz and attendance bots** at Boring Security, built with developers to reduce manual class tracking
